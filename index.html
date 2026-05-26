@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type="number" id="table" placeholder="enter number">
+        <input type="submit" value="print" onclick="return abs()">
+    </form>
+
+    <p id="ree">result</p>
+<script>
+    function abs(){
+        var num = document.getElementById("table").value
+        var num2 = "";
+
+        for(var a=1; a<=10; a++){
+            num2 += num + "*" + a + "=" + (num * a) + "<br>";
+        }
+
+        document.getElementById("ree").innerHTML = num2;
+
+        return false
+    }
+</script>
+
+</body>
+</html>
